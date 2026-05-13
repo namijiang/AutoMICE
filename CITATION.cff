@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+title: "AutoMICE: Automated Micro-CT Imaging Contouring Engine"
+message: "If you use AutoMICE or the underlying SwinUNETR mouse micro-CT model, please cite the paper below."
+type: software
+authors:
+  - family-names: Jiang
+    given-names: Lu
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Xu
+    given-names: Di
+  - family-names: Xu
+    given-names: Qifan
+  - family-names: Chatziioannou
+    given-names: Arion
+  - family-names: Iwamoto
+    given-names: Keisuke S.
+  - family-names: Hui
+    given-names: Susanta
+  - family-names: Sheng
+    given-names: Ke
+repository-code: "https://github.com/namijiang/AutoMICE"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "Robust Automated Mouse Micro-CT Segmentation Using Swin UNEt TRansformers"
+  authors:
+    - family-names: Jiang
+      given-names: Lu
+    - family-names: Xu
+      given-names: Di
+    - family-names: Xu
+      given-names: Qifan
+    - family-names: Chatziioannou
+      given-names: Arion
+    - family-names: Iwamoto
+      given-names: Keisuke S.
+    - family-names: Hui
+      given-names: Susanta
+    - family-names: Sheng
+      given-names: Ke
+  journal: "Bioengineering"
+  year: 2024
+  doi: "10.3390/bioengineering11121255"
+  url: "https://doi.org/10.3390/bioengineering11121255"
